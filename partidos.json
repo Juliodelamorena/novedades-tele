@@ -1,0 +1,185 @@
+{
+ "fecha": "2026-12-03",
+ "partidos": [
+  [
+   "Premier League",
+   "Tottenham",
+   "Fulham",
+   "2026-12-03T20:00:00Z"
+  ],
+  [
+   "La Liga",
+   "Alavés",
+   "Espanyol",
+   "2026-12-04T20:00:00Z"
+  ],
+  [
+   "Premier League",
+   "Chelsea",
+   "Liverpool",
+   "2026-12-05T12:30:00Z"
+  ],
+  [
+   "La Liga",
+   "Racing de Santander",
+   "Deportivo de La Coruña",
+   "2026-12-05T13:00:00Z"
+  ],
+  [
+   "Premier League",
+   "Aston Villa",
+   "Crystal Palace",
+   "2026-12-05T15:00:00Z"
+  ],
+  [
+   "Premier League",
+   "Bournemouth",
+   "Hull City",
+   "2026-12-05T15:00:00Z"
+  ],
+  [
+   "Premier League",
+   "Leeds",
+   "Ipswich",
+   "2026-12-05T15:00:00Z"
+  ],
+  [
+   "Premier League",
+   "Manchester United",
+   "Coventry",
+   "2026-12-05T15:00:00Z"
+  ],
+  [
+   "La Liga",
+   "Rayo Vallecano",
+   "Levante",
+   "2026-12-05T15:15:00Z"
+  ],
+  [
+   "La Liga",
+   "Villarreal",
+   "Real Sociedad",
+   "2026-12-05T17:30:00Z"
+  ],
+  [
+   "Premier League",
+   "Nottingham Forest",
+   "Brighton",
+   "2026-12-05T17:30:00Z"
+  ],
+  [
+   "La Liga",
+   "FC Barcelona",
+   "Celta",
+   "2026-12-05T20:00:00Z"
+  ],
+  [
+   "Premier League",
+   "Brentford",
+   "Manchester City",
+   "2026-12-05T20:00:00Z"
+  ],
+  [
+   "La Liga",
+   "Osasuna",
+   "Elche",
+   "2026-12-06T13:00:00Z"
+  ],
+  [
+   "Premier League",
+   "Everton",
+   "Fulham",
+   "2026-12-06T14:00:00Z"
+  ],
+  [
+   "Premier League",
+   "Newcastle",
+   "Sunderland",
+   "2026-12-06T14:00:00Z"
+  ],
+  [
+   "La Liga",
+   "Athletic Club",
+   "Real Madrid",
+   "2026-12-06T15:15:00Z"
+  ],
+  [
+   "La Liga",
+   "Getafe",
+   "Valencia",
+   "2026-12-06T17:30:00Z"
+  ],
+  [
+   "La Liga",
+   "Atlético de Madrid",
+   "Real Betis",
+   "2026-12-06T20:00:00Z"
+  ],
+  [
+   "La Liga",
+   "Sevilla",
+   "Málaga",
+   "2026-12-07T20:00:00Z"
+  ],
+  [
+   "Champions League",
+   "Viking",
+   "Feyenoord",
+   "2026-12-08T17:45:00Z"
+  ],
+  [
+   "Champions League",
+   "Villarreal",
+   "Sabah",
+   "2026-12-08T17:45:00Z"
+  ],
+  [
+   "Champions League",
+   "AEK Atenas",
+   "Galatasaray",
+   "2026-12-08T20:00:00Z"
+  ],
+  [
+   "Champions League",
+   "Roma",
+   "Sporting de Portugal",
+   "2026-12-08T20:00:00Z"
+  ],
+  [
+   "Champions League",
+   "Aston Villa",
+   "París Saint-Germain",
+   "2026-12-08T20:00:00Z"
+  ],
+  [
+   "Champions League",
+   "FC Barcelona",
+   "Manchester City",
+   "2026-12-08T20:00:00Z"
+  ],
+  [
+   "Champions League",
+   "Bayern de Múnich",
+   "Slavia de Praga",
+   "2026-12-08T20:00:00Z"
+  ],
+  [
+   "Champions League",
+   "Manchester United",
+   "RB Leipzig",
+   "2026-12-08T20:00:00Z"
+  ],
+  [
+   "Champions League",
+   "Nápoles",
+   "Brujas",
+   "2026-12-08T20:00:00Z"
+  ],
+  [
+   "Champions League",
+   "Real Betis",
+   "Como",
+   "2026-12-09T17:45:00Z"
+  ]
+ ]
+}
